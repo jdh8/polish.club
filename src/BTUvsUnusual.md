@@ -6,13 +6,13 @@ Unusual.
 
 ## The third cuebid
 
-This is one key difference between BTU vs Unusual and the literature.  The BTU
-variation uses the lowest **three** bids from the following list:
+This is a key difference between BTU vs Unusual and standard literature.  The
+BTU variation uses the lowest **three** bids from the following list:
 
-- The cuebids, the bids that name an opponent suit
+- Cuebids naming an opponent's suit
 - 2NT or 4NT
 
-Let me provide some examples for clarity.
+Here are some examples for clarity:
 
 |      Auction      | BTU v U bids |
 |------------------|-------------|

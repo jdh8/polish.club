@@ -1,10 +1,10 @@
 # (1y) 1NT
 
-I suggest playing Gladiator at (1M) 1NT, which is more effective against a major
-suit opening, especially 1♠.  Aggressor can have 5 hearts at (1♠) 1NT because 2♥
-would be an underbid.  We get an additional cuebid to invite with 3 hearts,
-roughly equivalent to Puppet Stayman.  There is also an indirect 3NT for choice
-of games with 3 hearts.
+I recommend playing Gladiator after (1M) 1NT.  It is especially effective
+against a major-suit opening—above all 1♠—because the overcaller may hold five
+hearts when 2♥ would be an underbid.  We gain an extra cuebid to invite with
+three hearts (roughly equivalent to Puppet Stayman) as well as an indirect 3NT
+for choice of games with three hearts.
 
 This version of Gladiator originates from a [BTU gadget][gadget].
 
@@ -65,7 +65,7 @@ Slow 3NT still has 3=♥ if the right-hand opponent bids up to 2NT.
 | X    | PEN, 3=♥
 | 3NT! | COG, 3=♥
 
-I have not yet come up with how we utilize the slow cuebid.
+I have not yet settled on a meaning for the slow cuebid.
 
 ## (1♥) 1NT
 
@@ -99,5 +99,5 @@ I have not yet come up with how we utilize the slow cuebid.
 
 ## (1♣♦) 1NT
 
-Otherwise, I suggest ignoring the minor suit opening.  Take the 1NT overcall as
-[a strong notrump opening](../1NT.md).
+Over a minor-suit opening, I recommend ignoring the opening and treating the
+1NT overcall just like [a strong notrump opening](../1NT.md).

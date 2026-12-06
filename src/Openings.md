@@ -1,18 +1,19 @@
 # Openings
 
-The 1♣ opening in *Polish Club 2020: Expert* contains minimum clubs.  This
-modern adjustment frees up 2♣ to preempt.
+The 1♣ opening in *Polish Club 2020: Expert* includes minimum hands with long
+clubs.  This modern adjustment frees up 2♣ as a preempt.
 
-[DUCE Polish][DUCE] 1♦ contains 18--20 unbalanced diamonds.  This method makes
-1♣ - 1♦ - 3♣♦ limited enough (21--23) for their level.
+As in [DUCE Polish][DUCE], 1♦ includes 18--20 unbalanced hands with diamonds.
+This keeps 1♣ - 1♦ - 3♣♦ limited enough (21--23) for their level.
 
 [DUCE]: https://iccs.pl/wp-content/uploads/2020/11/Wspolny-Jezyk-DUCE-wersja-Q1.2021.pdf
 
-Precision-like 1♥♠ narrow down possibilities.  Responder judges better and bids
-faster:
+Precision-like 1♥♠ openings narrow down the possibilities, letting responder
+judge faster and bid more accurately:
 
-- Game jumps are not only weak preempts but also non-slam values.
-- Frequent passes threaten to close bidding when games are out of sight.
+- Jumps to game can be either weak preempts or non-slam hands with game values.
+- Frequent passes make it harder for opponents to balance when game is out of
+  reach.
 
 |      | |
 |------|-|
@@ -57,14 +58,15 @@ one-level opening nor a preempt.
 Partner's initial pass limits their hand and changes the purpose of an opening.
 A light opening directs the lead and competes for the partscore.
 
-Light openings are for balanced and wasted hands, whose values scatter in short
-suits.  Light shapely hands still open at the 2-level, so the ranges overlap.
+Light openings are for balanced or wasted hands whose values are scattered in
+short suits.  Light shapely hands still open at the 2-level, so the strength
+ranges overlap.
 
-- **Minor suits:** Such 11-counts are good for 1♣♦ if these minor suits are
-  worth leading.
-- **Major suits:** Such hands can go lower to 9+.  Drury keeps 3-card limit
+- **Minor suits:** Such 11-counts are good for 1♣♦ when the minor suit is worth
+  leading.
+- **Major suits:** Such hands can go as low as 9+.  Drury keeps 3-card limit
   raises at the 2-level.  A light 1♥ promises 3+♠, so opener can always pass 1♠.
-  Light hearts with short spades open 2♦♥ or pass.
+  Light heart hands with short spades open 2♦♥ or pass.
 
 | P - | |
 |----|-|
@@ -94,16 +96,16 @@ opening for a hand already worth opening.
 
 ### (40)45
 
-You have no problem with rebidding the major suit or 2♣.  I believe that 4M5♣
-better describes your hand than 4M4♦.
+You have no problem rebidding the major suit or 2♣.  I believe that 4M5♣
+describes your hand better than 4M4♦.
 
 ### (31)45
 
-There is no natural diamond reverse in Polish 1♣.  The only chance to introduce
-diamonds is at the opening.  I'd open 1♦ until the artificial 1♣ - 1♦ - 2♦ relay
-(21+ any) takes over.
+There is no natural diamond reverse in Polish 1♣, so opening 1♦ is the only
+chance to introduce diamonds naturally.  I open 1♦ until the artificial
+1♣ - 1♦ - 2♦ relay (21+ any) takes over.
 
 ### 2245
 
-Similar to (31)45, but 1NT and 1♣ - 1♦ - 1NT accept (5422), so 15--20 hands
-need not open 1♦.
+This is similar to (31)45, except that 1NT and 1♣ - 1♦ - 1NT accept (5422), so
+15--20 hands need not open 1♦.

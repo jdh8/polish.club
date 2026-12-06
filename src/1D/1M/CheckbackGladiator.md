@@ -20,6 +20,9 @@ scheme, the name, and its history.
 | 3♥   | S/T, 6+♥
 | 3♠   | S/T, 4+♠
 
+After a minimum 1NT rebid by responder, opener passes or clarifies strength and
+shape:
+
 | 1♦ - 1♥ -<br>1♠ - 1NT - | |
 |-----|-|
 | 2♣  | NF, 4+♣
@@ -34,8 +37,8 @@ scheme, the name, and its history.
 
 ### The 2♣ checkback
 
-The special game force here is mild balanced slam try (15--17), interested when
-opener bypasses 2♦.
+The special game force here is a mild balanced slam try (15--17), interested in
+slam whenever opener bypasses 2♦.
 
 | 1♦ - 1♥ -<br>1♠ - 2♣ - | |
 |-----|-|
@@ -47,6 +50,8 @@ opener bypasses 2♦.
 | 3♦  | INV, 6+♦
 | 3♥  | FG, 3=♥
 | 3♠  | INV, 5+♠, 6+♦
+
+After opener completes the 2♦ puppet, responder places the contract or invites:
 
 | 1♦ - 1♥ -<br>1♠ - 2♣ -<br>2♦ - | |
 |-----|-|
@@ -61,11 +66,11 @@ opener bypasses 2♦.
 
 ### The 2♦ game force
 
-This game-forcing checkback probes 3-card support or a whole extra trick (about
-15--17).  This strength cut helps slam investigation since the 2♣ checkback
-asks for half-tricks.
+This game-forcing checkback probes for 3-card support or a full extra trick
+(about 15--17).  This strength cutoff helps slam investigation, whereas the 2♣
+checkback probes for half-tricks.
 
-Obvious maximum rebids are 2♠ and 3♥.  The other rebids show minimum hands.
+The clear maximum rebids are 2♠ and 3♥; all other rebids show minimum hands.
 
 | 1♦ - 1♥ -<br>1♠ - 2♦ - | |
 |-----|-|
@@ -78,11 +83,10 @@ Obvious maximum rebids are 2♠ and 3♥.  The other rebids show minimum hands.
 
 ### By passed hand
 
-There are definitely no slam tries by passed hand.  Direct 3x become strongly
-shaped invitations without a doubt.  The debate is whether 2♦ is still an
-artificial checkback.  To avoid confusion, I suggest keeping 2♦ artificial.
-Openings in the third and fourth seat can be light.  Hence, 2♦ invites full
-openers.
+A passed hand has no slam tries, so direct 3x rebids become strongly shaped
+invitations.  The only question is whether 2♦ remains an artificial checkback.
+To avoid confusion, I keep 2♦ artificial: because third- and fourth-seat
+openings can be light, 2♦ invites opposite a full opening.
 
 | P - 1♦ -<br>1♥ - 1♠ - | |
 |-----|-|
@@ -90,8 +94,9 @@ openers.
 
 ## 1♦ - 1♥ - 1NT
 
-The special game force via 2♣ is choice of games with relatively balanced and
-exactly 6 cards in the bid major.  It is not (5332) because 1♦ is never (4333).
+The special game force via 2♣ is a choice of games with a relatively balanced
+hand holding exactly six cards in the bid major (not (5332), since 1♦ is never
+(4333)).
 
 | 1♦ - 1♥ -<br>1NT - | |
 |---------|-|
@@ -109,6 +114,8 @@ exactly 6 cards in the bid major.  It is not (5332) because 1♦ is never (4333)
 | 4♣!     | SPL, 0--1♣, 6+♥
 | 4♦      | FG, 4+♦, 6+♥
 
+After opener completes the 2♦ puppet:
+
 | 1♦ - 1♥ -<br>1NT - 2♣ -<br>2♦ - | |
 |-----|-|
 | 2♥  | S/O, 5+♥
@@ -120,6 +127,9 @@ exactly 6 cards in the bid major.  It is not (5332) because 1♦ is never (4333)
 | 3NT | COG, 6=♥
 
 ## 1♦ - 1♠ - 1NT
+
+The structure mirrors 1♦ - 1♥ - 1NT, with 2♥ available to show four hearts
+invitational or stronger:
 
 | 1♦ - 1♠ -<br>1NT - | |
 |---------|-|
@@ -139,6 +149,8 @@ exactly 6 cards in the bid major.  It is not (5332) because 1♦ is never (4333)
 | 4♣!     | SPL, 0--1♣, 6+♠
 | 4♦      | FG, 4+♦, 6+♠
 | 4♥!     | SPL, 0--1♥, 6+♠
+
+After opener completes the 2♦ puppet:
 
 | 1♦ - 1♠ -<br>1NT - 2♣ -<br>2♦ - | |
 |-----|-|

@@ -1,8 +1,8 @@
 # Notation on suit variables
 
-In competitive and defensive bidding, combinations of calls grow factorially.
-It is convenient to replace unknown suits with variables, just like how algebra
-brings computation to a higher level.
+In competitive and defensive bidding, the number of possible auctions grows
+factorially.  Replacing unknown suits with variables lets us describe general
+patterns cleanly, much as algebra generalizes arithmetic.
 
 This book usually follows principles introduced in BML and [CSS][css].
 

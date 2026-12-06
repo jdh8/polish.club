@@ -1,16 +1,16 @@
 # ![Strawberry Polish Club](favicon-bdbfa069.svg)
 
-Strawberry Polish Club has a wider 1♦ and narrower 1♥♠︎ than *Polish Club 2020:
-Expert*.  The wide 1♦ aims to solve rebidding problems in the nebulous 1♣
-opening.  Precision-like narrow major suits are followed by precise educated
-guesses and hence harder to defend.
+Strawberry Polish Club has a wider 1♦ and narrower 1♥♠ than *Polish Club 2020:
+Expert*.  The wider 1♦ relieves the nebulous 1♣ opening of awkward rebids,
+while Precision-like narrow major openings let responder judge faster and give
+opponents less information to defend against.
 
 Polish Club serves as a gateway to the world of forcing clubs.  Its bidding
 structure is similar to 2/1, the lingua franca of modern bridge.
 
 ## Hand evaluation
 
-- **HCP:** the well-known Milton Work's 4-3-2-1 count
+- **HCP:** the well-known Milton Work 4-3-2-1 count
 - **Points:** HCP + upgrade
   - Upgrade an unbalanced hand by 1
   - Upgrade by 1 more with 10+ cards in the two longest suits
@@ -61,8 +61,8 @@ Implicit `P*` prepends every auction, assuming that nobody plays significant
 passes (likely a HUM).  Thus <code>P - 1♥ - 1NT -</code> starts with 2-3 initial
 passes and the 1♥ opener gets to bid.
 
-The header of a bidding table shows the auction so far.  Body rows then adds
-calls.  The second header cell states constraints: restrictions on
+The header of a bidding table shows the auction so far, and body rows add the
+next call.  The second header cell states constraints: restrictions on
 [suit variables](Defense/SuitVariables.md) as inequalities, such as
 <code>x < y</code>, or the meaning of an opposing call, such as
 <code>Both majors</code>.  Suit variables are lowercase and carry no implicit
@@ -71,10 +71,11 @@ rules.  Start each new round with
 
 ## Punctuation
 
-Descriptions in bidding tables are dense in information.  To make them concise,
-I use [abbreviations suggested by WBF][abbr] in tables and words in paragraphs.
-Familiar convention names such as RKCB stay abbreviated in paragraphs too.
-Strength ranges and suit lengths keep their compact notation.
+Descriptions in bidding tables are dense with information.  To keep them
+concise, I use [abbreviations suggested by the WBF][abbr] in tables and full
+words in paragraphs.  Familiar convention names such as RKCB stay abbreviated
+in paragraphs too.  Strength ranges and suit lengths keep their compact
+notation.
 
 [abbr]: http://www.worldbridge.org/wp-content/uploads/2017/04/Guidetocompletion.pdf
 

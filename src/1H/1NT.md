@@ -17,16 +17,16 @@ balanced medium still has to bid 2♣ on a doubleton, and 2♦ can be 4531.
 | 3♠   | 15--16, 4+♠, 6+♥
 | 3NT! | Gambling, 7+♥ AKQ, no outside A/K
 
-Just like [1♠ - 1NT](../1S/1NT.md), the threshold of suit quality is based on
-[Binky Points][binky].
+Just as in [1♠ - 1NT](../1S/1NT.md), the suit-quality threshold between 2NT and
+3♥ is based on [Binky Points][binky].
 
 [binky]: https://bridge.thomasoandrews.com/bridge/valuations/additive.html
 
 ## Impossible spades
 
-Spades that responder rebids must be artificial because 1NT already denies
-spades.  Over 2♣ the impossible 2♠ is the traditional invitational club raise:
-opener signs off in 2NT or 3♣ or bids game.
+Any spade bid by responder on the second round is artificial because 1NT
+already denied four spades.  Over 2♣, the impossible 2♠ is the traditional
+invitational club raise: opener signs off in 2NT or 3♣, or bids game.
 
 | 1♥ - 1NT -<br>2♣ - | |
 |-----|-|
@@ -37,9 +37,10 @@ opener signs off in 2NT or 3♣ or bids game.
 | 3♣  | NF, 5+♣
 | 3♦  | INV, 6+♦
 
-Over 2♦♥ there are two or more invitations to carry, so 2♠ becomes a
-[puppet to 2NT][heitzman].  The following 3-bid is then the invitational version
-of the same call, while the direct 3-bid is to play.
+Over 2♦ and 2♥ there are multiple invitational hands to distinguish, so 2♠
+becomes a [puppet to 2NT][heitzman].  Responder's 3-level continuation is then
+the invitational version of the same bid, while a direct 3-level bid is to
+play.
 
 [heitzman]: https://bridgewinners.com/article/view/the-impossible-two-spades/
 
@@ -56,9 +57,9 @@ of the same call, while the direct 3-bid is to play.
 | 3♣ | INV, 6+♣
 | 3♦ | INV, 4+♦
 
-Over 2♥ opener has shown 6+♥, so the direct minor bids are signoffs out of the
-misfit.  The puppet carries the limit raise and invitations in either minor. The
-direct 3♥ is the weaker raise with 3 trumps.
+Over 2♥ opener has shown 6+♥, so direct minor bids are signoffs out of the
+misfit.  The 2♠ puppet carries both the heart limit raise and invitations in
+either minor, while direct 3♥ is the weaker raise with three trumps.
 
 | 1♥ - 1NT -<br>2♥ - | |
 |-----|-|

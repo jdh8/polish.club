@@ -5,25 +5,24 @@ them from the general to the specific.
 
 ## Italian control bids
 
-The famous Italian Blue team devised the Italian style of control bidding.  A
-control can be 1st-round (ace or void) or 2nd-round (king or singleton).  It is
-more important to show controls at low steps.  Bypassing a step denies all
-controls in that suit.
+The famous Italian Blue Team devised the Italian style of control bidding.  A
+control can be 1st-round (ace or void) or 2nd-round (king or singleton).
+Showing controls cheaply takes priority, and bypassing a suit denies any
+control in it.
 
 ## Kickback philosophy
 
-Traditionally, new suits above 3NT are reserved for control bidding by default.
-Consequently, conventional notrumps ask quantitative questions.  These
-conventions work perfectly for spades but sometimes impose problems on minor
-suits.
+Traditionally, new suits above 3NT are control bids by default, leaving
+conventional notrumps to ask quantitative or key-card questions.  This works
+smoothly for spades but often creates awkwardness when a minor is trump.
 
-Kickback originally applies to RKCB.  The lowest control bid above 4x swaps with
-4NT.  This approach can be generalized to other conventional notrumps, such as
-(non-)serious 3NT and Turbo 4NT.
+Kickback originally applies to RKCB, swapping the lowest control bid above 4x
+with 4NT.  The same principle generalizes to other conventional notrumps, such
+as (non-)serious 3NT and Turbo 4NT.
 
-Moreover, when the trump suit is a minor, a voluntary 4♣♦ itself is a slam try.
-Move the conventional notrump further down to 4♣♦ reenables control bids in all
-side suits.
+Moreover, when the trump suit is a minor, a voluntary 4♣ or 4♦ is already a
+slam try.  Moving the conventional notrump further down to 4♣♦ re-enables
+control bids in every side suit.
 
 | Trump | RKCB/Turbo | Non-serious |
 |---|-----------|-----|
@@ -34,15 +33,14 @@ side suits.
 
 ## Turbo
 
-Turbo is one of the most undervalued slam bidding tools.  Turbo shows an even
-number of key cards rather than asking.  It does a better job in minor suits
-than in major suits.  I would recommend using Turbo in minor suits and RKCB in
-major suits.
+Turbo is one of the most undervalued slam-bidding tools.  Rather than asking,
+Turbo shows an even number of key cards.  It shines in minor suits more than in
+majors, so I recommend playing Turbo for minors and RKCB for majors.
 
-Turbo has slightly lower resolution in key cards than RKCB, but it benefits
-minor suits in two ways.  First, Turbo 4NT prevents bypassing our minor suit
-game, especially 5♣.  Second, Turbo 4♣♦ leaves all control bids intact.  This
-method allows checking controls as if for major suit slams.
+Turbo gives slightly lower resolution on key cards than RKCB, yet benefits
+minor-suit slams in two ways.  First, Turbo 4NT avoids bypassing our minor-suit
+game, especially 5♣.  Second, Turbo 4♣♦ leaves all side-suit control bids
+intact, letting us check controls just as in major-suit slams.
 
 Traditionally, the trump queen is shown at 5NT.  **If the trump suit is agreed
 before 3NT, move Turbo down to 4♣♦ and show the trump queen at 4NT.**  This way,

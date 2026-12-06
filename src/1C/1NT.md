@@ -10,10 +10,10 @@ responses deny 4-card majors and 6-card minors.
 
 ## 1♣ - 1NT {#1C-1NT}
 
-I took the artificial 2♦ relay from [FunBridge](https://funbridge.com).  I found
-it better than most Polish Club literature.  I also swap steps for minor suits
-for consistency with the bidding system.  Clubs probably indicates a fit, so it
-deserves the higher step.
+I adopted the artificial 2♦ relay from [FunBridge](https://funbridge.com),
+which I prefer to most Polish Club literature.  I also swap the steps for the
+minor suits for consistency with the rest of the system: clubs are more likely
+to be a fit, so they take the higher step.
 
 | 1♣ - 1NT - | |
 |-----|-|
@@ -27,6 +27,9 @@ deserves the higher step.
 | 3NT | S/O, 16+
 | 4♣♦ | S/T, SOL 7+#
 
+Responder answers the 2♦ relay by showing a five-card minor or clarifying
+strength and minor lengths:
+
 | 1♣ - 1NT -<br>2♦ - | |
 |-----|-|
 | 2♥! | 5--6♦
@@ -39,6 +42,9 @@ deserves the higher step.
 | 3NT | MAX, 2--4♦, 2--4♣
 
 ## 1♣ - 2NT
+
+With responder already showing 10--11 balanced, opener signs off or makes a
+slam try:
 
 | 1♣ - 2NT - | |
 |-----|-|

@@ -17,7 +17,7 @@ doubleton.
 | 3♠   | 15--16, ((6+♠, AJT+) or 7+♠)
 | 3NT! | Gambling, 7+♠ AKQ, no outside A/K
 
-The threshold of suit quality is based on [Binky Points][binky]:
+The suit-quality threshold between 2NT and 3♠ is based on [Binky Points][binky]:
 
 > ```
 > Holding     NT   Suit
@@ -42,10 +42,10 @@ The threshold of suit quality is based on [Binky Points][binky]:
 
 ## Precision 2NT
 
-The invitational 2NT from Precision shows 6 cards in the major.  Opener is a
-narrow maximum, so responder places the contract.  The only artificial bid is
-3♣, asking whether opener holds three hearts so the best contract is 4♥.
-Everything else is natural.  A weak club one-suiter has to pass.
+The invitational 2NT rebid from Precision shows a 6-card spade suit with a
+narrow maximum, so responder can usually place the contract.  The only
+artificial bid is 3♣, asking whether opener holds three hearts to reach 4♥;
+everything else is natural, and a weak club one-suiter must pass.
 
 | 1♠ - 1NT -<br>2NT - | |
 |-----|-|

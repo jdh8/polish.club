@@ -1,21 +1,20 @@
 # Strong 1NT
 
-This bidding system has a strong notrump opening.  In contrast to *Polish Club 2020*,
-this opening allows a 5-card major or a 6-card minor.  All the possible
-distributions are:
+This system uses a strong notrump opening.  Unlike *Polish Club 2020*, it
+allows a 5-card major or a 6-card minor.  The permitted distributions are:
 
 - 2--4♠, 2--4♥, 2--6♦, 2--6♣
 - 5M(332)
 
-Inclusive opening of 1NT solves rebidding problems:
+An inclusive 1NT opening solves several recurring rebidding problems:
 
-- Failure to reverse (especially a red suit) in competition
-- Awful rebidding to 1♥ - 1♠
-- Tricky rebidding to 1♥♠ - 1NT
+- Failing to reverse (especially in a red suit) in competition
+- Awkward rebids after 1♥ - 1♠
+- Tricky rebids after 1♥♠ - 1NT
 
-Narrow (11--16) major suit openings welcome Precision-like continuations.  Fast
-and precise bidding follows.  Now we open 1NT for balanced 17-counts and 1♣ for
-unbalanced ones.
+Narrow (11--16) major openings welcome Precision-like continuations, producing
+fast and accurate auctions.  Balanced 17-counts open 1NT, while unbalanced
+17-counts open 1♣.
 
 | 1NT - | |
 |------|-|
@@ -52,10 +51,10 @@ include weak hands.
 - **Garbage Stayman:** 3+♠, 3+♥, 4+♦
 - **Crawling Stayman:** 4+♠, 4+♥, 0--4♦, besides Garbage Stayman
 
-The ulterior motive of Garbage Stayman is to **pass** any opener's rebid,
-including 2♦.  Crawling Stayman expands the plan.  Responder can now take out
-with weak 4+♠ and 4+♥, even short in diamonds.  Responder *crawls* to 2♥ P/C
-over 2♦ when lacking diamonds.
+The goal of Garbage Stayman is to **pass** any rebid by opener, including 2♦.
+Crawling Stayman extends this idea: responder can also escape with a weak
+4+♠, 4+♥ hand even when short in diamonds, *crawling* to a pass-or-correct 2♥
+over 2♦.
 
 ## Discussion on bidding 4=♠ and 5+♥
 
@@ -92,6 +91,10 @@ step (3♠ over 3♥, 3NT over 3♠) is a generic slam try.
 
 ## Minor suit transfers
 
+2♠ transfers to clubs or carries a quantitative notrump invitation; 2NT
+transfers to diamonds or shows a diamond-club two-suiter.  Opener clarifies
+strength and fit (or stopper) on the way:
+
 | 1NT - 2♠ - | |
 |-----------|-|
 | 2NT       | MIN
@@ -108,6 +111,9 @@ step (3♠ over 3♥, 3NT over 3♠) is a generic slam try.
 | 3NT! | 5--6♦, good ♣ stopper
 
 ## Puppet Stayman at 3♣
+
+3♣ asks for a five-card major; 3♦ denies one, followed by Smolen-style transfers
+to right-side a 4-4 major fit:
 
 | 1NT - 3♣ - | |
 |----------|-|

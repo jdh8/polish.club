@@ -1,8 +1,8 @@
 # (1y) X
 
-The takeout double is one of the oldest conventions.  Most players bid naturally
-to the double.  However, I suggest transfer advances at 3y+.  This way, we can
-separate paths to suit games by strength and by length.
+The takeout double is one of the oldest conventions in bridge.  While most
+players respond naturally, I recommend transfer advances from 3y upward,
+separating paths to suit games by both strength and length.
 
 | (1y) X - | x < y < z |
 |------|---|
@@ -15,6 +15,9 @@ separate paths to suit games by strength and by length.
 | 3x   | INV, 10--12, 5+#
 | 3yz! | TRF INV+, 10+, 5+ next suit
 | 3♠!  | Ask for stopper
+
+At the 4-level, Leaping Michaels shows strong two-suited hands while natural
+jumps are preemptive:
 
 | (1M) X - | |
 |-----|-|

@@ -1,11 +1,12 @@
 # Natural (1NT)
 
-*Good, Better, Best* recommends using conventional double over a strong notrump.
-We consider a natural notrump opening strong if at least half of the hands
-contain 15+ HCP. For instance, 14--16 is considered strong but 13--15 is not.
+*Good, Better, Best* recommends a conventional double over a strong notrump.
+We classify a natural notrump opening as strong if at least half of its range
+is 15+ HCP—for example, 14--16 counts as strong, while 13--15 does not.
 
-Landy 2♣, showing both majors, is a simple and effective defense to any natural
-notrump opening.  As for strength, I recommend 10--15 but 5--11 by passed hand.
+Landy 2♣, showing both majors, is a simple and effective defense against any
+natural notrump opening.  I recommend 10--15 points by an unpassed hand and
+5--11 by a passed hand.
 
 | (1NT)  | NAT |
 |------|---|
@@ -17,7 +18,8 @@ The unusual (1NT) 2NT is the same as our [unusual notrump opening](../2NT.md).
 
 ## Woolsey double
 
-Against strong notrump or by passed hand, play [Woolsey] double in any seat.
+Against a strong notrump or by a passed hand, play a [Woolsey] double in any
+seat.
 
 [Woolsey]: https://www.bridgebum.com/multi_landy.php
 

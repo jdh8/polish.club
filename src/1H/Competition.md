@@ -2,8 +2,8 @@
 
 ## Over (X)
 
-Notrump becomes cuebid after a double.  We still need fit-showing jumps, so
-Truscott 2NT fits well.
+Notrump becomes a cuebid after a double.  Because we still want fit-showing
+jumps, Truscott 2NT fits well.
 
 | 1♥ (X) | |
 |------|-|
@@ -21,8 +21,8 @@ Truscott 2NT fits well.
 ## Over (1♠) {#1H-1S}
 
 [Bo-Yin Yang](https://www.ptt.cc/man/BridgeClub/D6D1/D49B/D823/M.1042682810.A.3EF.html)
-found that 1♥ (1♠) is highly similar to 1♥ (X) and introduced the following
-bidding structure to BTU in 1999.
+observed that 1♥ (1♠) closely resembles 1♥ (X) and introduced the following
+structure to BTU in 1999.
 
 | 1♥ (1♠) | |
 |------|-|
@@ -52,8 +52,8 @@ I suggest bidding mostly naturally over 1♥ (1NT), including 2♣.
 
 ## Over (2♣♦)
 
-Transfers à la Rubens applies over 1♥ (2♣♦).  Note that 2NT is natural because
-we still have 2♥.
+Transfers à la Rubens apply over 1♥ (2♣♦).  Note that 2NT remains natural
+because 2♥ is still available.
 
 | 1♥ (2♣♦) | |
 |-----|-|
@@ -94,8 +94,8 @@ hearts.  Responses 3♠ and above are the same as over [1♥ (1♠)](#1H-1S).
 | 4♦!  | STR PRE, 4+♥
 | 4♥   | PRE, UNBAL 4+♥
 
-Doubling the cuebid is penalty oriented and lead directing.  It promises
-strength, denies good distributional raise (balanced 3=♥ at most), and
+Doubling the 2♥ cuebid is penalty-oriented and lead-directing.  It promises
+strength, denies a distributional raise (holding at most a balanced 3=♥), and
 encourages leading from a side suit.
 
 | 1♥ (2♥) | |

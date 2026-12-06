@@ -1,8 +1,8 @@
 # Multi (2♦)
 
-I regard [Multi vs Multi][mvm] as a specialized version of Unusual vs Unusual.
-X remains "penalizing" either suit but longer.  Cuebids are reordered and show
-unbid (minor) suits.
+I view [Multi vs Multi][mvm] as a specialized version of Unusual vs Unusual.
+Double still "penalizes" either major with length (5+ cards), while the cuebids
+are reordered to show the unbid minor suits.
 
 [mvm]: https://chrisryall.net/bridge/multi-v-multi-2d.htm
 
@@ -16,13 +16,13 @@ unbid (minor) suits.
 | 3♦   | NAT, 8--13, 6+♦
 | 3M!  | NF Michaels, 5+#, usually 5+♦♣
 
-Different from [BTU vs Unusual](../BTUvsUnusual.md), 2♠ and 2NT are two-under transfers.
-The non-forcing Herbert negative step serves as an escape.
+Unlike [BTU vs Unusual](../BTUvsUnusual.md), 2♠ and 2NT are two-under
+transfers, leaving the cheapest step as a non-forcing Herbert negative escape.
 
 ## (2♦) X
 
-Here I recommend a modified version of Rumpelsohl.  Frequently pass 2♦x with 4+
-diamonds to ease slam exploration, especially for minor suit slams.
+Here I recommend a modified Rumpelsohl.  Pass 2♦x freely with 4+ diamonds to
+simplify slam exploration, especially for minor-suit slams.
 
 | (2♦) X - | |
 |------|-|
@@ -42,10 +42,10 @@ diamonds to ease slam exploration, especially for minor suit slams.
 | 3♦! | S/T, 18+
 | 3M  | NAT, 15--17, 5+#
 
-When the right-hand opponent bids, X is penalty and usually short in the other
-major.  We play Rubinsohl here because we need to bid diamonds.  Please refrain
-from penalizing with length in both major suits.  It is usually better to make our own contract
-than setting their doubled partscore.
+When right-hand opponent bids, double is penalty and usually short in the other
+major.  We play Rubinsohl here because we still need a way to bid diamonds.
+Avoid doubling for penalty with length in both majors: making our own contract
+usually scores better than setting a doubled partscore.
 
 | (2♦) X (2M) | P/C |
 |------|---|
@@ -59,20 +59,20 @@ than setting their doubled partscore.
 
 | (2♦) X (3M) | P/C |
 |---|---|
-| X | PEN, usuaully short in the other major
+| X | PEN, usually short in the other major
 
-After opener shows their major, doubler always penalizes when holding the same
-suit.  This action is mostly safe because doubler sits behind the opener.  More
-importantly, this treatment creates a negative inference that a pass implies
-holding the other major.
+After opener reveals their major, doubler always doubles for penalty when
+holding that suit.  This is generally safe because doubler sits behind opener;
+more importantly, it creates a negative inference that a pass implies holding
+the other major.
 
 - (2♦) X (2♠) - (3♥) X = Usually hearts
 - (2♦) X (2♠) - (3♥) - = Spades!
 
 ## (2♦) 2♥
 
-Partner is limited and balanced like the 1NT opening.  I suggest playing like
-Rumpelsohl at 2♥x.
+Partner's hand is limited and balanced, much like a 1NT opening.  I recommend
+playing a modified Rumpelsohl similar to over (2♥) X.
 
 | (2♦) 2♥ - | |
 |-----|-|
@@ -85,6 +85,10 @@ Rumpelsohl at 2♥x.
 | 3♠! | TRF, FG, 6+♣
 
 ## Transfer to minors
+
+Over the two-under minor transfers, the next step is a non-forcing negative
+denying support, accepting the transfer is to play, and new suits are natural
+and forcing:
 
 | (2♦) 2♠ - | |
 |------|-|

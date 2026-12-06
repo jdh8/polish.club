@@ -1,18 +1,17 @@
 # Kickback RKCB 1430
 
-RKCB is a powerful modern tool for slam bidding.  It checks quality of trumps
-and controls at the same time.  Nevertheless, its location at 4NT can be
-inconvenient when the agreed trump is a minor suit.  As per the useful space
-principle, the fix is to move RKCB down to 4x+1.  Sometimes, this treatment
-conflicts with an existing natural 4y.  I propose the following algorithm to
-resolve where RKCB is.
+RKCB is a powerful modern tool for slam bidding, checking trump quality and
+controls at the same time.  Its usual home at 4NT, however, can be inconvenient
+when the agreed trump suit is a minor.  Following the useful space principle,
+Kickback moves RKCB down to 4x+1.  Because this can sometimes conflict with a
+natural 4y bid, I use the following rule to locate RKCB:
 
-1. Do not use RKCB for minor suits.  Use Turbo 4NT or even 4♣♦ instead.
-2. With a heart fit, only use 4♠ as RKCB when it cannot be interpreted as
-   natural and non-forcing.  Otherwise, use 4NT as RKCB.
+1. Do not use RKCB for minor suits; use Turbo 4NT (or 4♣♦) instead.
+2. With a heart fit, use 4♠ as RKCB only when it cannot be interpreted as
+   natural and non-forcing; otherwise use 4NT.
 
-- **Key cards** are the 4 aces and the trump king.
-- The 10th trump equates to the trump queen.
+- **Key cards** are the four aces and the trump king.
+- A 10th trump counts as the trump queen.
 
 | 4y - | |
 |----|-|
@@ -24,9 +23,9 @@ resolve where RKCB is.
 ## Anti-spiral scan
 
 Spiral scan[^spiral] is a relay scheme that maps lower steps to more important
-features.  Anti-spiral scan, to a slam-forcing asking bid, attempts signing off
-at 6x to deny the most important feature.  In general, the higher the step, the
-fewer features it indicates.
+features.  Anti-spiral scan reverses that order after a slam-forcing ask,
+signing off at 6x to deny the most important feature; in general, the higher
+the step, the fewer features it promises.
 
 [^spiral]: Regina Bridge Club.  [Spiral scanning after RKCB](https://reginabridge.com/content/conventions/Spiral%20scanning%20after%20RKCB.txt).  
 Neil H. Timm.  [Using Spiral Scan Bids with Jacoby 2NT](https://www.bridgewebs.com/ocala/Spiral%20Scan%20Bids%20after%20Jacoby%202NT.pdf).
@@ -44,9 +43,9 @@ queen nor any useful void.
 | \[5x+1..6x&minus;1] | Trump Q and *this* king
 | 5NT                 | Trump Q but no side kings
 
-If the asking bid is above 5x, it is slam-forcing and the anti-spiral scan comes
-into play.  The cheapest step catches all unallocated side kings.  This
-agreement helps further asking.
+If the asking bid is above 5x, it is slam-forcing and the anti-spiral scan
+comes into play.  The cheapest step catches any unallocated side king, leaving
+room for further investigation.
 
 | 5z -                | 5z > 5x |
 |---------------------|---|

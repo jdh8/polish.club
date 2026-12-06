@@ -2,8 +2,8 @@
 
 ## 1NT (X)
 
-I suggest [Terrorist's runout][run] regardless of what (X) means.  This runout
-also applies to a conventional double, yet responder can also pass balanced
+I suggest [Terrorist's runout][run] regardless of what (X) means.  The same
+runout works against a conventional double, though responder can pass balanced
 hands more often.
 
 [run]: https://www.ptt.cc/man/BridgeClub/D6D1/D49B/D823/DD4E/M.1160796412.A.8E9.html
@@ -26,13 +26,13 @@ Opener often runs with clubs because it is hard for responder to do so.
 
 ## 1NT (2♣)
 
-*Systems on* is a decent approach over 1NT (2♣︎).  The overcall is somewhat
-ignored, and X replaces the stolen bid of 2♣.  Since continuations over 1NT are
-major-suit oriented, it matters whether (2♣) shows a major suit.
+*Systems on* is a solid approach over 1NT (2♣).  We largely ignore the
+overcall, and X replaces the stolen 2♣ Stayman bid.  Because continuations over
+1NT are major-suit oriented, the details depend on whether (2♣) shows a major.
 
 ### (2♣) shows both majors
 
-This kind of 2♣︎ requires extra care.  I recommend BTU vs Unusual.
+This 2♣ overcall requires extra care; I recommend BTU vs Unusual.
 
 | 1NT (2♣) | Both majors |
 |------|---|
@@ -55,9 +55,9 @@ Ignore the (2♣) overcall.  X replaces the Stayman 2♣ as usual.
 
 ## 1NT (2♦♥♠)
 
-**Rubinsohl** covers these auctions.  As with Rubens advances, transfer
-structure saves bidding space.  Showing the suit quickly also improves
-competitive accuracy.
+**Rubinsohl** covers these auctions.  As with Rubens advances, a transfer
+structure saves bidding space, and showing suits quickly improves competitive
+accuracy.
 
 | 1NT (2♦) | |
 |------|-|
@@ -79,8 +79,8 @@ competitive accuracy.
 | 3♥!  | INV+ TRF to 3♠
 | 3♠!  | FG TRF to 3NT or 4♣
 
-Against (2♠), swap 3♥ and 3♠ as in [Larry Cohen][larryco] to avoid declaring
-hearts.
+Against (2♠), swap 3♥ and 3♠ as in [Larry Cohen's Transfer Lebensohl][larryco]
+to avoid wrong-siding hearts.
 
 [larryco]: https://www.larryco.com/bridge-articles/transfer-lebensohl
 
@@ -108,9 +108,11 @@ hearts.
 
 ## 1NT (3♣)
 
+Transfers continue at the 3-level over a 3♣ overcall:
+
 | 1NT (3♣) | |
-|------|---|
-| X    | OPT
-| 3♦!  | INV+ TRF to 3♥
-| 3♥!  | INV+ TRF to 3♠
-| 3♠!  | FG TRF to 3NT or 4♦
+|-----|-|
+| X   | OPT
+| 3♦! | INV+ TRF to 3♥
+| 3♥! | INV+ TRF to 3♠
+| 3♠! | FG TRF to 3NT or 4♦

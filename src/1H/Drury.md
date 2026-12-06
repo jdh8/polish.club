@@ -3,8 +3,9 @@
 A passed hand cannot force to game, so 2♣ shows a limit raise instead of the
 [game-forcing relay](2C.md).  Other responses to [1♥](../1H.md) are unchanged.
 
-Reverse Drury is de facto standard.  The original Drury becomes the *lesser*
-panda.
+Reverse Drury is the de facto standard; the original Drury has become the
+*lesser* panda.  Opener rebids 2♥ with a light opening and 2♦ as a catchall for
+a full opening:
 
 | P - 1♥ -<br>2♣ - | |
 |------|-|

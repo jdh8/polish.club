@@ -11,8 +11,9 @@ to end the debate between standard and negative free bids.
 - 2♣: transfer, 5+♦
 - 2♠: transfer, 5+♣
 
-We somehow ignore the meaning of overcalls to deal with artificial and psychic
-bids.  If we need to keep the bidding open, the nebulous 1♠ gets the job done.
+We largely ignore the meaning of opponents' overcalls so the structure holds up
+against artificial and psychic bids.  When we need to keep the bidding open,
+the nebulous 1♠ gets the job done.
 
 This competitive Transfer Walsh is the **Cachalot** (Bessis, *Le Bridgeur*
 852, 2011; Voldoire, 909, 2017).  Opener completes a major transfer at the
@@ -28,8 +29,8 @@ wider than the minimum 2M.  The full rebid tables follow in
 
 ## Over (X)
 
-Natural notrump is not very useful after a double, so let's also use it for
-transfers.  Then 1♠ takes care of diamonds, the only suit left over.
+Natural notrump is rarely useful after a double, so we use 1NT for transfers as
+well.  That leaves 1♠ to cover diamonds, the remaining suit.
 
 | 1♣ (X) | |
 |------|-|
@@ -120,5 +121,5 @@ After 2♣, advance as in the [Landy defense to 1NT](../Defense/1NT/2C.md).
 
 ## Over (2♣+)
 
-Treat 1♣ (2♣+) like [1NT (2♣+)](../1NT/Competition.md).  Opener has shown no suit
-but strength.
+Treat 1♣ (2♣+) like [1NT (2♣+)](../1NT/Competition.md), since opener has shown
+strength rather than a suit.

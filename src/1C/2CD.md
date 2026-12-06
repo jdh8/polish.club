@@ -1,22 +1,21 @@
 # Swapped 2♣♦
 
-The positive responses 2♣♦ show 5+ cards in the other minor suit.  They are
-game-forcing by an unpassed hand, like 2/1.  This method helps find minor suit
-slams.  I spell out the minor suits because there is a subtle difference between
-them.  Finding a big fit in clubs is easier because opener can have a minimum
-hand with long clubs.
+The positive responses 2♣♦ show 5+ cards in the other minor suit and are
+game-forcing by an unpassed hand, as in 2/1.  This helps find minor-suit slams.
+I list the two responses separately because there is a subtle difference
+between them: finding a club fit is easier since opener can hold a minimum hand
+with long clubs.
 
-Opener reverses with extra values to utilize higher steps to send information.
-This avoids an awkward situation Bridge World calls "two temporizers and zero
-describers."  Deviating from *Polish Club 2020: Expert*, I define 1♣ - 2♣♦ - 2♥♠
-as reverses.  I believe this treatment helps find the best contract.  When we
-only have a game, we want to play in a major suit despite a better minor fit.
-However, we play the best fit in a slam to maximize our chances, especially at
-IMPs.
+Opener reverses with extra values to use the higher steps descriptively,
+avoiding what *The Bridge World* calls "two temporizers and zero describers."
+Deviating from *Polish Club 2020: Expert*, I define 1♣ - 2♣♦ - 2♥♠ as reverses.
+This helps reach the right contract: when we have only game values, we prefer a
+major suit even with a better minor fit; in slam, we want our best fit to
+maximize our chances, especially at IMPs.
 
-Over the 2♣ response that shows diamonds, jumps to 3♦♥♠ are natural because
-there is no assured fit yet.  Moreover, 3♥♠ usually indicate diamond shortage
-and suggest major suit games instead.
+Over the 2♣ response showing diamonds, jumps to 3♦♥♠ are natural because no fit
+is assured yet.  In particular, 3♥♠ usually imply diamond shortness and suggest
+a major-suit game instead.
 
 | 1♣ - 2♣ - | |
 |-----|-|
@@ -29,8 +28,8 @@ and suggest major suit games instead.
 | 3♥♠ | S/T, 15+, 4+#, 5+♣
 | 3NT | COG, 15--17, 0--2♦
 
-Over the 2♦ response that shows clubs, jumps to 3♦♥♠ are Splinter bids because a
-fit in clubs is already established.
+Over the 2♦ response showing clubs, jumps to 3♦♥♠ are Splinters because a club
+fit is already established.
 
 | 1♣ - 2♦ - | |
 |-------|-|
@@ -41,7 +40,7 @@ fit in clubs is already established.
 | 3♦♥♠! | SPL, 15+, 0--1#, 4+♣
 | 3NT!  | COG, 15--17, 4+♣
 
-1♣ - 2♣♦ - 3NT handles 15--17 choice of games because these hands would be
-otherwise hard to describe.  It is usually fine to group 11--14 and 18+ together
-because the latter can unilaterally explore slams, given a partner already
-game-forcing.
+1♣ - 2♣♦ - 3NT handles 15--17 choice-of-games hands, which are otherwise
+awkward to describe.  Grouping 11--14 and 18+ together works well because the
+stronger hand can always explore slam unilaterally opposite a game-forcing
+partner.

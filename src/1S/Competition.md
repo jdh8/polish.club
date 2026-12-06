@@ -1,7 +1,7 @@
 # Competitive bidding
 
-Notrump becomes a cuebid after a double.  We still need fit-showing jumps, so
-Truscott 2NT fits well.
+Notrump becomes a cuebid after a double.  Because we still want fit-showing
+jumps, Truscott 2NT fits well.
 
 | 1♠ (X) | |
 |------|-|
@@ -24,8 +24,8 @@ Natural defense suffices over 1♠ (1NT).
 | X    | PEN, INV+
 | 2NT! | LIM 4+♠ or UNBAL FG
 
-Transfers à la Rubens apply over 1♠ (2♣♦♥).  Note that 2NT is natural because
-we still have 2♠.
+Transfers à la Rubens apply over 1♠ (2♣♦♥).  Note that 2NT remains natural
+because 2♠ is still available.
 
 | 1♠ (2x) | |
 |-----|-|
@@ -50,7 +50,7 @@ we still have 2♠.
 |-----|-|
 | 3♣♦ | INV, 6+#
 
-Doubling the cuebid is penalty oriented and lead directing.
+Doubling the 2♠ cuebid is penalty-oriented and lead-directing.
 
 | 1♠ (2♠) | |
 |---|-|

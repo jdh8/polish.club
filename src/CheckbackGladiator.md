@@ -34,10 +34,11 @@ There are 3 artificial relays in Checkback Gladiator:
 - **2♦:** game-forcing checkback
 - **2NT:** transfer to clubs
 
-As a corollary, natural 2x are wide-range invitations and 3x become slam tries.
-Compared with XYZ in literature, direct 2x are swapped with the variants in 2♣.
-This is because invitations are prone to competition, so they take the direct
-route; a weak hand can afford to sign off a round later.
+As a corollary, natural 2x rebids become wide-range invitations and 3x rebids
+become slam tries.  Compared with standard XYZ in the literature, direct 2x
+bids swap roles with the weak variants in 2♣: invitations are more vulnerable
+to opponent competition and benefit from taking the direct route, whereas weak
+hands can afford to sign off a round later.
 
 ## Why Gladiator rather than Stayman
 

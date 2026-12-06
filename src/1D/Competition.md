@@ -1,14 +1,15 @@
 # Competitive bidding
 
-This part shares similarities with [the 1♣ opening](../1C/Competition.md).
-There are also differences because 1♦ shows a long suit that allows further
-preempts.
+This chapter shares much with [the 1♣ opening](../1C/Competition.md), with key
+differences because 1♦ promises a real diamond suit that allows immediate
+preemptive raises.
 
 ## Over (X)
 
-- Notrump transfers to clubs as its natural meaning is not very useful.
-- Unlike 1♣ (X), there is no space for Transfer Walsh here.
-- Reuse 1♦ (X) 2♣ for Flannery because the rebidding problem persists.
+- Notrump transfers to clubs, as natural notrump is rarely useful over a double.
+- Unlike 1♣ (X), there is no room for Transfer Walsh here.
+- 1♦ (X) 2♣ takes over Reverse Flannery because the same rebidding problem
+  persists.
 
 | 1♦ (X) | |
 |------|-|
@@ -24,6 +25,9 @@ preempts.
 | 3M   | PRE, 7+#
 
 ## Over (1♥)
+
+Double and 1♠ remain transfers as over 1♣ (1♥), while 2♠ serves as the
+invitational-or-stronger diamond raise:
 
 | 1♦ (1♥) | |
 |-----|-|
@@ -74,7 +78,8 @@ After 2♣, advance as in the [Landy defense to 1NT](../Defense/1NT/2C.md).
 
 ## Over (2♣)
 
-With clubs directly below diamonds, bidding after 1♦ (2♣) is pretty natural.
+With clubs sitting directly below diamonds, responses after 1♦ (2♣) stay mostly
+natural.
 
 | 1♦ (2♣) | |
 |-----|-|
@@ -101,9 +106,9 @@ both minors.
 
 ## Over (2M)
 
-Rubinsohl follows 1♦ (2M).  The forcing raise 3♣ and the preemptive raise 3♦
-put immediate pressure on the opponents with the diamond fit.  FunBridge also
-inspired the Strawberry add-on of 3♥♠.
+Rubinsohl applies after 1♦ (2M).  The forcing 3♣ raise and preemptive 3♦ raise
+put immediate pressure on the opponents whenever we have a diamond fit.  The
+3♥♠ continuations are a Strawberry add-on inspired by FunBridge.
 
 | 1♦ (2M) | |
 |----------|-|

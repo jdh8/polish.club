@@ -14,6 +14,9 @@ the book.
 [multi-vs-weak-twos.md](multi-vs-weak-twos.md) is withdrawn. No change
 proposed.**
 
+**Provisional:** BBA was not told what the opening shows; see Disclosure
+below. A disclosed rerun is queued.
+
 ## The measurement
 
 Each comparison ran over 1,638,400 boards per vulnerability (none and both)
@@ -74,10 +77,16 @@ against +0.0060).
 
 ## What the measurement cannot see
 
-- **Disclosure.** Our convention card to BBA was unchanged and still carries
-  the WJ header, under which BBA expects WJ's own two-suited 2♥/2♠ rather
-  than Muiderberg. How BBA actually defends the opening was not checked, so
-  part of the gain may be BBA misdefending a call it misreads.
+- **Disclosure.** On our convention card BBA was told nothing about the
+  opening: it read 2♥/2♠ as undefined (any hand, 0 to 37 points, 0 to 13
+  cards in every suit). In direct seat, none vulnerable, BBA doubled our
+  2♥/2♠ about three fifths as often as a natural weak two (8.8% and 8.5%
+  against 14.6% and 13.7%) and only on stronger hands (average 17.5 HCP
+  against 16.0 and 15.8), so its takeout double is largely gone. Opener's
+  hands differ (five-four against a six-card suit), making the comparison
+  indicative rather than a measurement, but part of the gain is BBA
+  defending blind. The verdict above is therefore provisional, and a rerun
+  with the opening disclosed as a five-card major two-suiter is queued.
 - **Untuned openings and continuations.** The Muiderberg bars and
   continuations are a first cut, untuned.
 - **Contested auctions.** The neural model that handles contested auctions

@@ -11,6 +11,9 @@ edits the book.
 
 **Verdict: the weak two wins. Proposed: see the last section.**
 
+**Withdrawn 15 December 2026:** Muiderberg repays the Multi's cost about
+four times over; see [muiderberg-beside-multi.md](muiderberg-beside-multi.md).
+
 ## The measurement
 
 Weak two minus Multi, 1,638,400 shared-seed boards per cell against BBA

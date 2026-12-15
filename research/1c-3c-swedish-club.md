@@ -120,3 +120,84 @@ jumps to `3m` over `1M`. The note's earlier proposal (INV via `1♦!` with
 Measured in pons `docs/strawberry.md` §6, round 15, and recorded in the fifth
 row of `docs/book-lab.md` §5; authored at pons commits `959c69a8` and
 `59a261f7`; book read at `230c272`.
+
+## Remeasured after the 3NT fix (2026-12-16)
+
+Both treatments from the 2026-12-15 test were rerun against the book's 9-11
+invitational `1♣ - 3♣` after the robot's opener raised its game-acceptance
+threshold from 23 to 24 combined HCP. Each vulnerability (none and both) ran
+1,638,400 boards against BBA on its 2/1 card; plain and PD are as in the
+section above (IMPs/board ±95%; NI = non-inferior, W = win, L = loss).
+
+### Result
+
+| Treatment | Vul | Deals affected | Plain | PD |
+| --- | --- | --- | --- | --- |
+| INV via `1♦!` | none | 583 | -0.0001 ±0.0002 (NI) | -0.0001 ±0.0002 (NI) |
+| INV via `1♦!` | both | 622 | -0.0000 ±0.0002 (NI) | -0.0001 ±0.0003 (NI) |
+| both-minors `2♠!` | none | 2,746 | +0.0002 ±0.0003 (NI) | +0.0002 ±0.0003 (NI) |
+| both-minors `2♠!` | both | 2,852 | +0.0002 ±0.0004 (NI) | +0.0001 ±0.0004 (NI) |
+
+Under the old 23-point threshold, both-minors `2♠!` won plain at both
+vulnerabilities (+0.0003 ±0.0003 and +0.0004 ±0.0004; totals +506 and +648
+plain IMPs). At 24 HCP it drops to +347 and +299 plain IMPs (+377 and +168 PD)
+and is non-inferior at both; INV via `1♦!` is slightly negative (-182 and -71
+plain; -172 and -137 PD). Two hand classes drive the change: deals where both
+treatments bid `3♣` and the robot's opener passes where the book bids `3NT`
+shrank from 69 boards (+128 and +163 plain) to 28 and 29 (+39 and +55), as
+intended, while club invitations through `1♦!` moved from flat (-3, -11) to a
+loss (-108 and -141 plain on 159 and 165 deals).
+
+### The floor of the constructive 3♣
+
+Under both-minors `2♠!`, constructive `3♣` floors of 5, 6, 7 and 8 points (top
+10) were compared in one-point steps. No step wins plain at both
+vulnerabilities: 7 to 6 is flat (+0.0000 ±0.0001 and -0.0000 ±0.0001, NI
+both); 6 to 5 loses plain at both vulnerable (-0.0001 ±0.0001 NI; -0.0002
+±0.0001 L); 7 to 8 wins plain at none vulnerable only (+0.0001 ±0.0001 W;
++0.0001 ±0.0001 NI) while winning PD in both (+0.0002 ±0.0001 W in each).
+Against the book's `3♣`, floor 8 likewise wins plain at none vulnerable only
+(+0.0003 ±0.0003 W; +0.0003 ±0.0004 NI).
+
+The main finding is a confound. After `1♣ - 3♣`, the robot's opener counts
+responder at the floor when deciding whether to bid `3NT` or a forcing
+`3♥`/`3♠` on a five-card major (needing 24 combined HCP), so every one-point
+floor step shifts opener's threshold by one HCP on every `3♣` hand. Splitting
+each step into responder's first call (`3♣` vs `1♦!`) and opener's answer
+shows responder's hands are within noise at every floor: 6-point `3♣` gains
+about +1 plain IMP per board, 7-point loses about half an IMP per board, and
+5-point is flat to negative, over 110 to 150 deals per step (95% noise roughly
+±140 IMPs). The clear signal is the robot's opener's forcing `3♥`/`3♠`:
+bidding it one HCP lighter at floor 8 gains +118 and +165 plain IMPs on 28
+deals per vulnerability (about +4 to +6 plain IMPs per board), and giving it
+up costs at floors 6 and 5. At floor 5 (both vulnerable), the worst boards are
+the robot's opener jumping `1♣ - 3♣ - 6♣` opposite a 5-count (3 of the worst
+6) and passing `3♣` on 18 HCP with a five-card major. The floor comparison
+therefore mostly measured opener's forcing major bid, not responder's floor.
+
+Split by opener's hand type (strong = 18+ HCP; balanced = 12-14 HCP with 4333,
+4432 or 5332; clubs = the rest), the weak jump to `3♣` shows the same pattern
+at every floor: it gains opposite a weak balanced opener (the obstruction
+case) and loses opposite strong and club openers, all within noise per class.
+
+### What the measurement cannot see
+
+Double dummy prices the weak jump's obstruction only through BBA's calls;
+BBA's card is unchanged and its reading of `1♣ - 3♣` was not checked. The
+floor sweep tested only both-minors `2♠!` against one opponent. None and both
+vulnerable share one seed (the same deals, not independent replications).
+Opener's hand-type classes are a reader classification by HCP and shape, not
+the book's. Still unpriced: `1♣ - 1♦ - 2♣ - 2♦` as 7-11 vs 8-11.
+
+### Proposal withdrawn
+
+The 2026-12-15 proposal (the both-minors `2♠!` treatment) no longer meets the
+bar of a plain win at both vulnerabilities. The page stays as it is: `1♣ - 3♣`
+remains 9-11 invitational. Both-minors `2♠!` keeps a positive point estimate
+(+347 and +299 plain IMPs), so it is unproven, not refuted. No floor other
+than 7 is supported.
+
+### Source
+
+Measured in pons `docs/strawberry.md` §6, round 17; base tree at pons commit
+`cb93446b`.

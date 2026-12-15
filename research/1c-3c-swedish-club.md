@@ -31,3 +31,92 @@ This is a proposal only, with no book changes to [`../src/1C.md`](../src/1C.md),
 Good 9–11 INV hands start with forcing 1♦ and make a new jump to 3♣ with 6+♣ after 1M, leaving 2♣ NF 7–11 5+♣ for residual hands. After opener's 2♣ rebid, the existing 3♣ INV with 4+♣ still applies. After an 18–20 1NT rebid, the 2♠ transfer is available and the partnership is in game already. Hands that are FG with clubs bid direct 2♦.
 
 The 9–10 band splits by judgement. For example, ♠xx ♥Axx ♦xx ♣KQJxxx takes the INV route because of ready tricks. The costs are losing a cheap 2♣ partscore on constructive hands and facing interference over 1♦ on invitations. Keep the passed-hand exception separate, since P–1♣–1♦ can be passed with a weak balanced hand and 4♦.
+
+## Measured with pons (2026-12-15)
+
+### What was compared
+
+Four treatments for an unpassed responder with six clubs and no four-card
+major over Polish `1♣` were tested against BBA (a strong 2/1 bridge robot)
+over 1,638,400 deals per vulnerability (none and both). Within 9-11 points
+and 6♣, INV meant 11 points or two of the top three club honours; every
+other 7-10 hand with 6♣ was CONST.
+
+- **Page baseline:** `1♣ - 3♣` = 9-11 INV, 6♣; `1♣ - 2♠!` = 9-11 INV, 6♦.
+- **INV via `1♦!`:** `3♣` = 7-10 CONST NF; ♣ INV bids `1♦!` then jumps to
+  `3♣` over `1M`; `2♠!` unchanged.
+- **Either-minor `2♠!`:** `3♣` CONST NF; `2♠!` = INV in either 6-card minor.
+- **Both-minors `2♠!`:** `3♣` CONST NF; `2♠!` = 9-11 INV, both minors (5-4+);
+  both one-minor INV hands start `1♦!` and jump to `3m` over `1M`.
+
+### Result
+
+Each deal was scored plain double dummy (best play of the reached contract
+with all four hands open) and perfect defense (the same play, with defenders
+doubling when profitable). Figures are IMPs per board vs the page baseline,
+plain / PD, with 95% half-widths; positive favours the alternative.
+
+| Treatment | Vul | Changed | Plain | PD |
+| --- | --- | ---: | --- | --- |
+| INV via `1♦!` | none | 623 | +0.0001 ±0.0002 | +0.0002 ±0.0002 |
+| INV via `1♦!` | both | 631 | +0.0002 ±0.0002 | +0.0002 ±0.0003 |
+| Either-minor `2♠!` | none | 839 | +0.0001 ±0.0001 | +0.0002 ±0.0002 |
+| Either-minor `2♠!` | both | 863 | +0.0002 ±0.0002 | +0.0001 ±0.0002 |
+| Both-minors `2♠!` | none | 2,581 | +0.0003 ±0.0003 | +0.0003 ±0.0004 |
+| Both-minors `2♠!` | both | 2,639 | +0.0004 ±0.0004 | +0.0002 ±0.0005 |
+
+The effect is tiny in absolute terms: three to four ten-thousandths of an IMP
+per board for both-minors `2♠!`, because about one deal in 600 is affected.
+Total plain / PD IMPs (none; both): INV via `1♦!` +210 / +389 and +291 /
++380; either-minor `2♠!` +196 / +255 and +288 / +232; both-minors `2♠!` +506
+/ +413 and +648 / +312. Only both-minors `2♠!` won plain in both
+vulnerabilities, with lower bounds sitting near zero.
+
+### Where the difference comes from
+
+In every version, the robot's opener bid `3NT` too freely opposite the INV:
+at 23 combined HCP (22 with three-card support) and no stopper check, so 14
+HCP or 13 with three cards opposite 9-11. Compared with the earlier baseline
+without that accept rule, signing off beat `3NT` by +517 / +1,497 IMPs on
+482 deals (none) and +690 / +1,849 on 495 (both), about +1.1 to +1.4 plain
+and +3.1 to +3.7 PD per deal. This overbidding, not the route, is what made
+constructive `3♣` look good in the first two alternatives: on deals where
+both versions bid `3♣`, opener passing under CONST instead of bidding `3NT`
+gained +212 of +210 plain IMPs at none and +282 of +291 at both (84 and 85
+deals). Rerouting ♣ INV itself was flat (+42 none, -3 both via `1♦!`; +17
+none, -14 both via `2♠!`), and 7-8 point `3♣` jumps were plain-flat (+1, +71)
+and lost PD (-129, -164). The note's earlier proposal (INV via `1♦!` with
+`2♠!` unchanged) measured as a wash.
+
+Both-minors `2♠!` also took a quarter of its plain gain from that `3NT` pass
+(+128 of +506 at none, +163 of +648 at both), but kept +378 (none) and +485
+(both) plain IMPs outside it (no confidence interval computed). Those came
+from ♦ INV via `1♦!` (+91, +237), 5-4 minors moved out of `1♦!` (+253, +187;
+PD -140, -307), and 6-4 hands (+37, +23); 5-4 hands moved out of `1NT`/`2NT`
+were plain-flat (+5, -8) and lost PD (-148, -216).
+
+### What the measurement cannot see
+
+(1) Every version sat on the light 23-HCP `3NT` accept rule; tightening it to
+24 or 25 combined HCP or requiring a stopper changes the baseline, so
+both-minors `2♠!` should be retested after that fix. (2) Double dummy counts
+a constructive `3♣` overbid in full and values obstruction only through what
+BBA chose to bid. (3) Hiding INV behind `1♦!` exposes fourth-hand overcalls
+to a neural fallback bidder never trained on a Polish club. (4) BBA's system
+card was unchanged; how it read `1♣ - 3♣` and `1♣ - 2♠!` was unchecked. (5)
+Under both-minors `2♠!`, `2♦` over `1♣ - 1♦! - 2♣` was 7-11; an 8-11 range
+was not priced. (6) All deals were played against one opponent, BBA.
+
+### Proposed change to the page
+
+Proposed to jdh8 to take or decline, for an unpassed hand with no four-card
+major: `1♣ - 3♣` = about 7-10, 6+♣, CONST NF; `1♣ - 2♠!` = 9-11 INV with
+both minors (5-4 or better); INV with one six-card minor starts `1♦!` and
+jumps to `3m` over `1M`. The note's earlier proposal (INV via `1♦!` with
+`2♠!` unchanged) measured as a wash and is not proposed.
+
+### Source
+
+Measured in pons `docs/strawberry.md` §6, round 15, and recorded in the fifth
+row of `docs/book-lab.md` §5; authored at pons commits `959c69a8` and
+`59a261f7`; book read at `230c272`.

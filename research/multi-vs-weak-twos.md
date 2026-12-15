@@ -11,8 +11,9 @@ edits the book.
 
 **Verdict: the weak two wins. Proposed: see the last section.**
 
-**Withdrawn 15 December 2026:** Muiderberg repays the Multi's cost about
-four times over; see [muiderberg-beside-multi.md](muiderberg-beside-multi.md).
+**Withdrawn 15 December 2026:** Muiderberg, once disclosed to BBA, repays
+the Multi's cost two to three times over; see
+[muiderberg-beside-multi.md](muiderberg-beside-multi.md).
 
 ## The measurement
 

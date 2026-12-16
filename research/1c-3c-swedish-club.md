@@ -201,3 +201,102 @@ than 7 is supported.
 
 Measured in pons `docs/strawberry.md` §6, round 17; base tree at pons commit
 `cb93446b`.
+
+## Remeasured with opener's forcing major freed (2026-12-16)
+
+The previous floor sweep was confounded because, after a constructive `1♣ - 3♣`
+(7-10), the robot's opener bid the game-forcing `3♥`/`3♠` (five-card major;
+responder raises with three and bids `3NT` otherwise) only with 24 combined HCP
+counting responder at the floor, so each floor step also shifted that
+threshold. Yet a `1♣` opener with a five-card major is always in the strong
+variant (17+ points counting shape upgrades of up to 2), since the club variant
+excludes a five-card major and the weak notrump variant has none. The gate
+therefore held back only 15-16 HCP hands upgraded for shape, such as 4=5=4=0 or
+2=6=5=0.
+
+### What was compared
+
+A fresh set of 1,638,400 deals was played double dummy at each of none and both
+vulnerable (the same deals at both vulnerabilities) by pons playing Strawberry
+against BBA on its 2/1 card. Four versions of the both-minors `2♠!` treatment
+(constructive `3♣` = 7-10, `2♠!` = 9-11 with both minors, one-minor invitations
+through `1♦!`) were tested against the page as written (`1♣ - 3♣` = 9-11
+invitational): the previous round's treatment with opener's forcing major gated
+as before; the same treatment with opener bidding the forcing `3♥`/`3♠` on any
+five-card major; and floor 6 (6-10) and floor 8 (8-10) versions of that ungated
+treatment, so the floor is compared with opener's forcing major held fixed.
+
+The reading rule was fixed before the results were read: opener's forcing major
+drops its gate unless freeing it loses; the floor moves off 7 only if the mean
+plain IMPs per affected deal (deals where responder's first call changes) is
+clearly different from zero in favour of the move; and the page changes only on
+a plain double-dummy win at both vulnerabilities.
+
+### Result
+
+Freeing opener's forcing `3♥`/`3♠` (any five-card major versus gated) changes
+52 deals at none vulnerable and 53 at both, every one of them opener bidding
+`3♥`/`3♠` instead of passing `3♣`, with 16 HCP (33 and 34 deals) or 15 HCP (19
+and 19). Plain scoring is +45 and +43 IMPs, about +0.8 IMPs per deal, well
+inside noise (95% interval roughly -1.3 to +3.0 per deal); perfect-defence (PD)
+scoring is -29 and -31 IMPs, also inside noise. The change is a wash, and the
+previous round's apparent +118 and +165 IMPs on 28 deals (16-HCP hands) did not
+replicate at that size. By the pre-set rule the robot drops the gate as the
+simpler rule (opener in the strong variant facing 7-10 has game values); this
+concerns only the robot's continuation, on which the page is silent.
+
+Against the page, the ungated treatment at floor 7 scores +0.0002 ±0.0003 plain
+IMPs/board (+348 IMPs) at none vulnerable and +0.0002 ±0.0004 (+265 IMPs) at
+both: not worse, not a win. The gated version replicated the previous round
+(+298 and +210 plain IMPs here against +347 and +299 there). Pooling the two
+rounds of the gated version (3,276,800 deals per vulnerability) gives plain
++0.00020 ±0.00021 at none (+645 IMPs) and +0.00016 ±0.00027 at both (+509
+IMPs), and PD +0.00021 ±0.00024 and +0.00007 ±0.00031: consistently positive,
+just short of a win at none vulnerable, not at both.
+
+### The floor of the constructive 3♣
+
+With opener's forcing major held fixed, the table reports plain IMPs per deal
+on deals where responder's first call changes, averaged over the two
+vulnerabilities (at floor 6, 6-point hands bid `3♣` instead of `1♦!`; at floor
+8, 7-point hands go through `1♦!` instead of `3♣`). One IMP per affected deal
+is about 0.0001 IMPs per board overall.
+
+| Floor step | Sample | Deals | Mean plain IMPs/deal (95% interval) |
+| --- | --- | --- | --- |
+| 7 to 6 | This round | 161 | +0.44 (-0.58 to +1.46) |
+| 7 to 6 | Previous | 128 | +1.00 |
+| 7 to 6 | Pooled | 289 | +0.69 (-0.07 to +1.45) |
+| 7 to 8 | This round | 143 | -1.20 (-2.20 to -0.19) |
+| 7 to 8 | Previous | 153 | +0.39 |
+| 7 to 8 | Pooled | 296 | -0.38 (-1.10 to +0.35) |
+
+Floor 8 is the one step double dummy rejects in this round; the previous
+round's gain at floor 8 came from opener's forcing major being one HCP lighter,
+not from responder's hands. Between 6 and 7 double dummy cannot separate the
+floors: floor 6 is positive in both rounds but falls short of the bar in both.
+Floor 7 therefore stays, as the book's judgement rather than a measured
+optimum.
+
+### What the measurement cannot see
+
+Double dummy prices the weak jump's obstruction only through BBA's calls, with
+one opponent whose card is unchanged. The two vulnerabilities share the same
+deals, so they are not independent replications. The continuation over the
+forcing major is a first cut: there is no slam try over `3♥`/`3♠`, and
+responder's `3NT` is not checked for stoppers. A decisive test at an effect of
++0.0002 IMPs/board would need about eight times the deals (roughly 13 million
+per vulnerability) and was not run.
+
+### Where this leaves the page
+
+No change is proposed; `1♣ - 3♣` stays 9-11 invitational. The both-minors
+treatment remains unproven, not refuted, with positive point estimates across
+three measurements but never by enough to meet the bar. If it were adopted on
+judgement, the evidence points to floor 7 (or 6), not 8, and opener's `3♥`/`3♠`
+forcing on any five-card major.
+
+### Source
+
+Measured in pons `docs/strawberry.md` §6, round 18; queue snapshot pons commit
+`1430d155`.

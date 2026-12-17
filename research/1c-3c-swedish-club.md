@@ -300,3 +300,108 @@ forcing on any five-card major.
 
 Measured in pons `docs/strawberry.md` §6, round 18; queue snapshot pons commit
 `1430d155`.
+
+## Clubs out of 1♦: the configuration to test (2026-12-18)
+
+Routing the six-card club invitation through `1♦!` was the one component that
+measured negative in earlier rounds (round 17: -108 and -141 plain IMPs on 159
+and 165 deals, inside noise). A club invitation therefore belongs in `2♠!` or
+`3♣`; if `3♣` is constructive, it goes to `2♠!`. The aim is to take club hands
+out of `1♦!` so calls promising a club fit can be bid aggressively. Everything
+below applies to an unpassed responder with no four-card major.
+
+### The configuration
+
+| Hand | Route | Notes |
+| --- | --- | --- |
+| 6+♣, 7-10 | `1♣ - 3♣` | CONST NF. |
+| 5+♣, 9-11, unbalanced (too shapely for natural `2NT`) | `1♣ - 2♠!` | INV; covers 6+♣ one-suiters and 5+♣ 4+♦ (5-5 included). |
+| 6+♦, 9-11 | `1♦!`, then jump to `3♦` over `1M` | Over `2♣`, bid `2♦`, which widens from 7-9 to 7-11. |
+| 5+♦, exactly 4♣ (6♦4♣ included), 9-11 | `1♦!`, then jump to `3♣` over `1M` | Over `2♣`, existing `3♣` INV (4+♣); over 18-20 `1NT`, existing `2NT` (6+♦ or 5+♦ 4+♣). |
+| 7-9 diamonds, or INV too weak for the three level | `1♦!`, then `2♦` | NF. |
+| Exactly 5♣, unbalanced, 7-9 | `1♦!`, then `2♣` over `1M` | The one club hand that cannot leave `1♦!`: too weak for `2♠!` and a 5-2 fit at the three level has no escape. |
+
+With six-card and balanced hands gone, `1♣ - 1♦! - 1M - 2♣` narrows to exactly
+5♣, 7-9, usually 4♦, so opener may correct to `2♦` with 2♣ and 4♦. Within 9-10
+points and 6♣ the split between `3♣` and `2♠!` is by judgement; earlier tests
+used 11 points or two of the top three club honours for INV.
+
+### Over `2♠!`
+
+| Call | Meaning |
+| --- | --- |
+| `2NT` | MIN, fewer than 3♣, NF. Responder bids `3♣` with 6+♣; with 5♣ and 4+♦ passes or bids `3♦`. |
+| `3♣` | MIN, 3+♣, S/O. |
+| `3♦!` | Game-interest ask (suggestion, not yet settled). Free because a natural `3♦` preference would force the one-suiter to `4♣`; only `3♥`, `3♠`, and `3NT` remain as replies, one step less room than a `2NT` ask. |
+| `3NT` | S/O. |
+
+A weak BAL opener with exactly 2♣ must hold 3-4♦ and 4-4 or 4-3 in the majors,
+so `2NT` never holds a short major and responder's `3♦` always finds a 7- or
+8-card fit. With 3+♣ opposite 5+♣ the `3♣` signoff is on 8+ cards. A club
+opener (5+♣ or 4414) has 9+ combined clubs opposite `2♠!` and 10+ opposite `3♣`
+(11+ when opener has 5+♣), which licenses bidding to the level of the fit.
+
+### Why two-suiters split at five clubs
+
+Four clubs do not promise a fit: opposite opener's doubleton they make six. If
+`2♠!` held every 5-4 minor hand, opener would need 4♣ to sign off in `3♣`,
+`2NT` would widen to 2-3♣ and could hold a doubleton major (4=2=4=3) facing
+responder's likely singleton, and responder escaping to `3♦` could not know
+opener's diamond length (2-4). The diamond-led two-suiter fits `1♦!` well:
+every opener rebid has a call, and because `1♣ - 1♦! - 1M - 3♣` shows 5+♦ and
+4♣ with orientation known, opener places the contract exactly (pass with clubs
+at least two longer than diamonds, otherwise `3♦`). Opposite a weak BAL opener
+only 4=4=2=3 lands on a seven-card fit. There is no `2NT` resting place on this
+route, so the jump needs a good 10-11 or a singleton; ordinary hands bid `2♦`.
+This mirrors the existing structure over `1♣ - 1♦! - 1NT`, where `2NT` is 6+♦
+or 5+♦ 4+♣ and `2♠!` is 6+♣.
+
+### What the evidence says about 7-10
+
+The measurements are compatible with 7-10 and give no reason to move it, but
+they do not prove it. With opener's forcing major held fixed (round 18), moving
+the floor from 7 to 8 lost -1.20 plain IMPs per affected deal (95% interval
+-2.20 to -0.19), and pooled with the previous round -0.38 (-1.10 to +0.35).
+Moving from 7 to 6 was +0.44 (-0.58 to +1.46), pooled +0.69 (-0.07 to +1.45).
+Thus 8 is the one floor a round rejected, 6 leans positive without reaching the
+bar, and 7 stands on judgement rather than as a measured optimum. The ceiling
+of 10 is set by the INV split above and was not varied.
+
+Constructive versus invitational `3♣` itself is unproven: the both-minors
+treatment carrying constructive `3♣` scored +0.0002 ±0.0003 (none) and +0.0002
+±0.0004 (both) plain IMPs/board against the page, never a win at both
+vulnerabilities. Double dummy prices the jump's obstruction only through BBA's
+own calls, so the main benefit of constructive `3♣` is likely under-counted,
+and its cost (7-8 point hands playing `3♣` instead of `2♣`) is counted in full.
+
+### What is not measured
+
+This configuration has not been measured as a whole. It differs from the round
+18 both-minors treatment in three ways: the club invitation goes through `2♠!`
+instead of `1♦!`; `2♠!` holds club-led hands (5+♣) instead of every 5-4 minor
+hand; and the diamond-led two-suiter goes through `1♦!`. Earlier component
+readings, all inside noise and not additive: club INV through `2♠!` was flat
+(+17 and -14 plain IMPs, round 15, under the old 23-HCP accept rule); diamond
+INV through `1♦!` scored +91 and +237; 5-4 minor hands moved out of `1♦!`
+scored +253 and +187 plain but -140 and -307 with perfect defence, hinting that
+three-level contracts on these hands are fragile. The passed-hand table is
+unchanged, so `P - 1♣ - 2♠!` (9-11, both minors 5-4+) will differ from the
+unpassed `2♠!`. Interference over `1♣ - 1♦!` is not yet written in the book,
+which matters more once diamond invitations hide there.
+
+### Status
+
+Chosen on judgement as the next configuration to test. No book change is
+proposed until it is measured. The bar is unchanged: a plain double-dummy win
+at both vulnerabilities.
+
+Queued 2026-12-18 as pons round 19 (`docs/strawberry.md` §6, pueue label
+`strawberry-club-led`): 1,638,400 deals at each of none and both vulnerable
+against BBA, this configuration and the round 18 both-minors treatment each
+against the page. As the robot plays it: "unbalanced" for a five-club `2♠!` is
+a singleton or void, so 2=2=4=5 stays in `1NT`/`2NT`; `3♦!` is not played, so
+opener decides game over `2♠!` by the same rule as over the page's `3♣`; over
+the `2NT` decline a 5♣-4♦ responder passes and a 5-5 bids `3♦`; and the jump
+to `3♣` over `1M` is any 9-11 with 5+♦ and exactly 4♣. One run of this size
+is unlikely to clear the bar at the effect sizes seen so far (about +0.0002
+IMPs/board); it adds a point estimate and a component split.

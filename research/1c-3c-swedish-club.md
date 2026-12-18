@@ -405,3 +405,139 @@ the `2NT` decline a 5♣-4♦ responder passes and a 5-5 bids `3♦`; and the ju
 to `3♣` over `1M` is any 9-11 with 5+♦ and exactly 4♣. One run of this size
 is unlikely to clear the bar at the effect sizes seen so far (about +0.0002
 IMPs/board); it adds a point estimate and a component split.
+
+## Measured: clubs out of 1♦ (2026-12-18)
+
+### What was compared
+
+This experiment compares three treatments for an unpassed responder with no
+four-card major over a Polish `1♣` opening:
+
+- **The current page:** `1♣ - 3♣` is invitational (9-11) with six clubs, and
+`1♣ - 2♠!` is invitational with six diamonds.
+- **The club-led arrangement (2026-12-18):** `1♣ - 3♣` is constructive (7-10);
+`1♣ - 2♠!` is the invitation with six clubs, or with five clubs and a singleton
+or void, declined by `3♣` on three clubs and a natural `2NT` on fewer; a
+six-diamond invitation goes through `1♦!` followed by a jump to `3♦`; and five
+diamonds with four clubs goes through `1♦!` followed by a jump to `3♣!`.
+- **The both-minors treatment:** the ungated both-minors arrangement tested in
+rounds 15, 17, and 18, included on the same deals as a third arm.
+
+All three were played in pons against the robot BBA (playing 2/1) over
+1,638,400 deals at each of two vulnerabilities (neither vulnerable and both
+vulnerable), scored double dummy in both plain IMPs (which governs the verdict)
+and perfect-defence IMPs (recorded alongside, not used as a veto against BBA).
+
+The robot's implementation of the club-led arrangement uses four
+simplifications: "unbalanced" for a five-club `2♠!` means a singleton or void;
+`3♦!` over `2♠!` is not played; over the `2NT` decline, a 5♣-4♦ responder
+passes and a 5-5 bids `3♦`; and the jump to `3♣` over `1M` is any 9-11 hand
+with 5+♦ and exactly 4♣.
+
+### Result
+
+IMPs per board with 95% confidence intervals (rounded to four decimals):
+
+| Comparison | Vulnerability | Plain IMPs/board | Perfect-defence IMPs/board |
+| --- | --- | --- | --- |
+| Club-led vs page | None | +0.0002 ± 0.0003 | +0.0002 ± 0.0003 |
+| Club-led vs page | Both | +0.0004 ± 0.0003 | +0.0003 ± 0.0004 |
+| Club-led vs both-minors | None | 0.0000 ± 0.0002 | 0.0000 ± 0.0002 |
+| Club-led vs both-minors | Both | +0.0001 ± 0.0003 | +0.0002 ± 0.0003 |
+| Both-minors vs page | None | +0.0003 ± 0.0003 | +0.0002 ± 0.0004 |
+| Both-minors vs page | Both | +0.0003 ± 0.0004 | +0.0002 ± 0.0004 |
+
+Against the current page, the club-led arrangement wins on plain IMPs at both
+vulnerable (+610 plain IMPs and +506 perfect-defence IMPs across 2,057
+contract-divergent deals) and is positive at neither vulnerable (+390 plain
+IMPs and +294 perfect-defence IMPs across 1,991 divergent deals), though the
+confidence interval at neither vulnerable still includes zero. This is the best
+single-round result of the series and the first arrangement to win a
+vulnerability cell outright.
+
+Against the both-minors treatment, the club-led arrangement is flat at neither
+vulnerable and slightly positive at both vulnerable; the two treatments are not
+separated.
+
+The both-minors treatment replicates against the page for a third time. Pooled
+with round 18 on fresh deals (3,276,800 deals per vulnerability cell, with zero
+shared divergent deals), it stands at plain +0.00024 ± 0.00021 at neither
+vulnerable (whose interval excludes zero) and +0.00022 ± 0.00026 at both
+vulnerable (whose interval includes zero), with perfect-defence figures of
++0.00016 ± 0.00024 and +0.00010 ± 0.00031. That pooled total was pre-registered
+as a report rather than a verdict.
+
+### Where the difference comes from
+
+The table below breaks down the contract-divergent deals between the club-led
+arrangement and the current page by hand category (mean plain IMPs per
+divergent deal shown with 95% intervals):
+
+| Hand category | Vulnerability | Divergent deals | Plain / perfect-defence total IMPs | Mean plain IMPs/deal |
+| --- | --- | ---: | --- | --- |
+| Six-club invitation (`2♠!` vs `3♣`) | None | 37 | +32 / -8 | +0.86 ± 1.56 |
+| Six-club invitation (`2♠!` vs `3♣`) | Both | 37 | +27 / +9 | +0.73 ± 1.34 |
+| Constructive `3♣` on 7-8 points (page bids `1♦!`) | None | 365 | +179 / -50 | +0.49 ± 0.56 |
+| Constructive `3♣` on 7-8 points (page bids `1♦!`) | Both | 368 | +131 / -148 | +0.36 ± 0.70 |
+| Both bid `3♣` (9-10, poor suit): opener passes constructive vs bidding `3NT` over invite | None | 38 | +62 / +147 | +1.63 ± 1.73 |
+| Both bid `3♣` (9-10, poor suit): opener passes constructive vs bidding `3NT` over invite | Both | 41 | +76 / +175 | +1.85 ± 2.34 |
+| Five clubs and a singleton or void (`2♠!` vs `1♦!`) | None | 424 | +96 / -86 | +0.23 ± 0.48 |
+| Five clubs and a singleton or void (`2♠!` vs `1♦!`) | Both | 445 | +160 / -74 | +0.36 ± 0.60 |
+| Six-diamond invitation (`1♦!` then `3♦` vs `2♠!`) | None | 998 | -43 / +194 | -0.04 ± 0.28 |
+| Six-diamond invitation (`1♦!` then `3♦` vs `2♠!`) | Both | 1,021 | +113 / +394 | +0.11 ± 0.32 |
+| Five diamonds and four clubs jumping to `3♣!` (page rebids `2♦`) | None | 113 | +58 / +71 | +0.51 ± 0.82 |
+| Five diamonds and four clubs jumping to `3♣!` (page rebids `2♦`) | Both | 130 | +76 / +112 | +0.58 ± 0.96 |
+| Remaining divergent deals | None | 16 | +6 / +16 | |
+| Remaining divergent deals | Both | 15 | +27 / +38 | |
+
+No individual category is separated from zero on plain IMPs, and every category
+except the six-diamond invitation at neither vulnerable is positive. The
+six-diamond invitation accounts for half of the divergent deals and is flat on
+plain IMPs while positive against perfect defence. The plain IMP gain is spread
+across the three club categories: the constructive `3♣` jump on 7-8 points, the
+five-club `2♠!` invitation, and the 9-10 point poor-suit `3♣` hands where
+opener passes instead of bidding `3NT`. The first two give some of their plain
+gain back against perfect defence, reflecting that three-level contracts on 7-8
+points or on a five-card suit are fragile against perfect defence, as round 15
+also suggested.
+
+Moving the six-club invitation to `2♠!` changes the contract on only 37 deals
+per vulnerability cell and is mildly positive, whereas routing that invitation
+through `1♦!` in round 17 measured negative. When the opponents pass
+throughout, the two methods reach the same contracts except for declarer: `4♠`
+is played by responder after `2♠!` rather than by opener after `3♣` (21 deals
+at neither vulnerable, 24 at both), and the `3♣` decline is played by opener
+after `2♠! - 3♣`. The remaining contract changes occur in competitive auctions
+where BBA cannot overcall `3♠` over `2♠!` the way it can over `3♣`, bidding
+`3♥`, `3♦`, or double instead. One competitive auction is worth noting: after
+`1♣ - 2♠! (3♥)`, opener's natural `4♠` on five spades was passed by responder
+holding a singleton (-6 plain IMPs at neither vulnerable, -8 at both, on one
+deal).
+
+### What the measurement cannot see
+
+- Double-dummy scoring measures the obstructive value of the constructive `3♣`
+jump only through how BBA bids over it, not through defensive or declarer
+errors at the table.
+- The two vulnerability cells share the same deals.
+- Every deal is played against one opponent, BBA.
+- How BBA reads the artificial `2♠!` response has not been checked.
+- No `3♦!` game ask over `2♠!` is included in the robot's bidding.
+
+### Where this leaves the page
+
+No change to the page is proposed. The bar for proposing a book change is a
+plain double-dummy win at both vulnerabilities, and this run met that bar at
+both vulnerable only. The club-led arrangement is therefore unproven, not
+refuted. It is no worse than the both-minors treatment, and no component of it
+is clearly negative. Because the observed effect is in the +0.0002 to +0.0004 IMPs per
+board range (earlier power estimates put a decisive verdict at +0.0002 near 13
+million deals per cell), a second run on fresh deals pooled with this one is
+the next step if wanted.
+
+### Source
+
+pons round 19, `docs/strawberry.md` section 6, pueue label
+`strawberry-club-led`, seed `1797560096261334325`, queue snapshot `87357997`;
+results in `ab-results/strawberry-club-led`. pons commit: "strawberry: read
+round 19, the club-led configuration wins at both only".

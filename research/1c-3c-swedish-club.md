@@ -487,7 +487,7 @@ divergent deal shown with 95% intervals):
 | Six-diamond invitation (`1♦!` then `3♦` vs `2♠!`) | Both | 1,021 | +113 / +394 | +0.11 ± 0.32 |
 | Five diamonds and four clubs jumping to `3♣!` (page rebids `2♦`) | None | 113 | +58 / +71 | +0.51 ± 0.82 |
 | Five diamonds and four clubs jumping to `3♣!` (page rebids `2♦`) | Both | 130 | +76 / +112 | +0.58 ± 0.96 |
-| Remaining divergent deals | None | 16 | +6 / +16 | |
+| Remaining divergent deals | None | 16 | +6 / +26 | |
 | Remaining divergent deals | Both | 15 | +27 / +38 | |
 
 No individual category is separated from zero on plain IMPs, and every category
@@ -541,3 +541,118 @@ pons round 19, `docs/strawberry.md` section 6, pueue label
 `strawberry-club-led`, seed `1797560096261334325`, queue snapshot `87357997`;
 results in `ab-results/strawberry-club-led`. pons commit: "strawberry: read
 round 19, the club-led configuration wins at both only".
+
+## Measured again: clubs out of 1♦ on fresh deals (2026-12-19)
+
+### What was compared
+
+This run repeats the comparison between the club-led arrangement and the
+current page from the previous section, using the same four simplifications in
+the robot's implementation, on 1,638,400 fresh deals at each of two
+vulnerabilities (neither vulnerable and both vulnerable). The both-minors
+treatment was not included this time. Both treatments were again played in pons
+against BBA (playing 2/1) and scored double dummy in plain IMPs (which governs
+the verdict) and perfect-defence IMPs (recorded alongside, not used as a veto
+against BBA).
+
+### Result
+
+IMPs per board for the club-led arrangement against the current page, with 95%
+confidence intervals (rounded to four decimals):
+
+| Run | Vulnerability | Plain IMPs/board | Perfect-defence IMPs/board |
+| --- | --- | --- | --- |
+| This run | None | 0.0000 ± 0.0002 | 0.0000 ± 0.0003 |
+| This run | Both | 0.0000 ± 0.0003 | 0.0000 ± 0.0004 |
+| Previous run | None | +0.0002 ± 0.0003 | +0.0002 ± 0.0003 |
+| Previous run | Both | +0.0004 ± 0.0003 | +0.0003 ± 0.0004 |
+| Pooled | None | +0.0001 ± 0.0002 | +0.0001 ± 0.0002 |
+| Pooled | Both | +0.0002 ± 0.0002 | +0.0001 ± 0.0003 |
+
+On the fresh deals alone, the club-led arrangement is a wash in both
+vulnerabilities: +7 plain IMPs and -66 perfect-defence IMPs across 1,852
+contract-divergent deals at neither vulnerable, and +34 plain IMPs and -26
+perfect-defence IMPs across 1,910 contract-divergent deals at both vulnerable.
+The previous run's plain-IMP win at both vulnerable did not repeat; the new
+estimate at both vulnerable (+0.00002 IMPs per board before rounding) lies
+about 1.5 standard errors below the previous run's (+0.00037).
+
+The two runs share zero deals (0 shared out of 1,638,400 in each run). Pooling
+them by board gives 3,276,800 deals per vulnerability cell: +397 plain IMPs and
++228 perfect-defence IMPs across 3,843 divergent deals at neither vulnerable,
+and +644 plain IMPs and +480 perfect-defence IMPs across 3,967 divergent deals
+at both vulnerable. Neither vulnerability cell separates from zero on plain
+IMPs in the pooled total.
+
+There is an important statistical caveat in reading the pooled numbers as an
+estimate: this second run was ordered only after seeing the positive result of
+the first run, so the first half of the pool is selected upward. The fresh run
+on its own is the unbiased estimate of the difference, and it is zero.
+
+### Where the difference comes from
+
+The table below pools the contract-divergent deals from both runs between the
+club-led arrangement and the current page by hand category (mean plain IMPs per
+divergent deal shown with 95% intervals):
+
+| Hand category | Vulnerability | Divergent deals | Plain / perfect-defence total IMPs | Mean plain IMPs/deal |
+| --- | --- | ---: | --- | --- |
+| Six-club invitation (`2♠!` vs `3♣`) | None | 84 | +29 / +9 | +0.35 ± 0.83 |
+| Six-club invitation (`2♠!` vs `3♣`) | Both | 85 | +15 / -6 | +0.18 ± 0.89 |
+| Constructive `3♣` on 7-8 points (page bids `1♦!`) | None | 674 | +245 / -236 | +0.36 ± 0.43 |
+| Constructive `3♣` on 7-8 points (page bids `1♦!`) | Both | 690 | +108 / -496 | +0.16 ± 0.52 |
+| Both bid `3♣` (9-10, poor suit): opener passes constructive vs bidding `3NT` over invite | None | 80 | +90 / +249 | +1.12 ± 1.25 |
+| Both bid `3♣` (9-10, poor suit): opener passes constructive vs bidding `3NT` over invite | Both | 83 | +90 / +276 | +1.08 ± 1.74 |
+| Five clubs and a singleton or void (`2♠!` vs `1♦!`) | None | 790 | +233 / -118 | +0.29 ± 0.35 |
+| Five clubs and a singleton or void (`2♠!` vs `1♦!`) | Both | 834 | +195 / -211 | +0.23 ± 0.42 |
+| Six-diamond invitation (`1♦!` then `3♦` vs `2♠!`) | None | 1,960 | -215 / +278 | -0.11 ± 0.20 |
+| Six-diamond invitation (`1♦!` then `3♦` vs `2♠!`) | Both | 2,000 | +223 / +862 | +0.11 ± 0.23 |
+| Five diamonds and four clubs jumping to `3♣!` (page rebids `2♦`) | None | 225 | +17 / +15 | +0.08 ± 0.55 |
+| Five diamonds and four clubs jumping to `3♣!` (page rebids `2♦`) | Both | 251 | +4 / +25 | +0.02 ± 0.63 |
+| Remaining divergent deals | None | 30 | -2 / +31 | |
+| Remaining divergent deals | Both | 24 | +9 / +30 | |
+
+This breakdown is descriptive only; no category is separated from zero on plain
+IMPs in either the fresh run or the pooled total. Three patterns repeated
+across both runs: five clubs and a singleton or void (`2♠!` vs `1♦!`) is
+positive on plain IMPs in all four run-vulnerability cells while giving some
+back against perfect defence in all four; the 9-10 point poor-suit `3♣` hands
+where opener passes the constructive bid instead of bidding `3NT` are positive
+on plain IMPs and more so against perfect defence in all four cells; and the
+constructive `3♣` jump on 7-8 points loses against perfect defence in all four
+cells (pooled -236 at neither vulnerable and -496 at both), while positive on
+plain IMPs in three of the four.
+
+Two patterns did not repeat: five diamonds and four clubs jumping to `3♣!` was
++58 / +76 plain IMPs in the first run and -41 / -72 on the fresh deals, leaving
+it flat when pooled; and the six-club invitation (`2♠!` vs `3♣`) was mildly
+positive before and is now flat. On the fresh deals, the six-club invitation
+again changed the contract on only 47 deals at neither vulnerable and 48 at
+both (30 and 31 of them uncontested, every one reaching `4♠` in both methods
+with only the declarer different; the other 17 in each cell contested). The
+six-diamond invitation (`1♦!` then `3♦` vs `2♠!`), half of all divergent deals,
+is again flat on plain IMPs and positive against perfect defence at both
+vulnerable, and negative on plain IMPs at neither vulnerable in both runs (-43
+and -172; pooled -0.11 ± 0.20 per deal).
+
+Correction to the previous section: its table printed `+16` for the
+perfect-defence total of the remaining divergent deals at neither vulnerable
+where `+26` is right, and has been corrected there.
+
+### Where this leaves the page
+
+No change to the page is proposed. The bar for proposing a book change is a
+plain double-dummy win at both vulnerabilities, and neither the fresh run nor
+the pooled total wins in either cell. The club-led arrangement therefore stays
+unproven rather than refuted: every pooled point estimate is positive, even
+though the fresh run alone is flat. If the effect is real, it is around +0.0001
+to +0.0002 IMPs per board, the same size the both-minors treatment showed over
+earlier runs. A decisive answer at that size would need roughly 13 million
+deals per vulnerability cell, which is not proposed.
+
+### Source
+
+pons round 19b, `docs/strawberry.md` section 6, pueue label
+`strawberry-club-led-2`, seed `1797586523890253573`, queue snapshot `0965d3b0`;
+results in `ab-results/strawberry-club-led-2`. pons commit: "strawberry: read
+round 19b, the club-led win does not replicate".

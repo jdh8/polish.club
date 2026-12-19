@@ -656,3 +656,17 @@ pons round 19b, `docs/strawberry.md` section 6, pueue label
 `strawberry-club-led-2`, seed `1797586523890253573`, queue snapshot `0965d3b0`;
 results in `ab-results/strawberry-club-led-2`. pons commit: "strawberry: read
 round 19b, the club-led win does not replicate".
+
+## Flipped on judgement (2026-12-20)
+
+The page (`src/1C.md` and `src/1C/1D.md`) now plays the club-led arrangement:
+`1♣ - 3♣` is constructive (7-10, 6+♣), `1♣ - 2♠!` is invitational (9-11, 5+♣,
+unbalanced), and after `1♣ - 1♦! - 1M` a jump to `3♣!` is invitational with 5+♦
+and 4+♣ while `3♦` is invitational with 6+♦. The measurement bar (a plain
+double-dummy win at both vulnerabilities) was not met; the two runs above show
+the change costs nothing measurable and gains nothing measurable. The switch
+was made on the author's bridge judgement for two reasons the measurement cannot
+price: more `3♣` contracts reached with a jump that preempts the opponents, and
+a better use for the jumps to `3♣` and `3♦` after `1♣ - 1♦! - 1M`. The `3♦!`
+game ask over `2♠!` is not adopted yet and remains a suggestion. The
+passed-hand table is unchanged.
